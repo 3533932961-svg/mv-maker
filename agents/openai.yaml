@@ -1,0 +1,4 @@
+interface:
+  display_name: "MV Maker"
+  short_description: "视频转 MP3、歌词对拍、画风选择，以及叙事 MV 的制作与审片"
+  default_prompt: "用 $mv-maker 根据这首歌制作 MV，先做听感笔记，到定画风时问我想怎么选。"
